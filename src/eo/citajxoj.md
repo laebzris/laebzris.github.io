@@ -1344,3 +1344,6 @@ tra la jaroj.
 
 
 - Tiu kiun la antikvuloj nomas lertan bataliston estas tiu kiu ne nur venkas, sed ankaŭ superas pri venki kun facileco.<br>—Sun TZU
+
+
+- Mi povus havi demandojn kiuj ne povas esti respondita, anstataŭ havi respondojn kiuj ne povas esti demandita.<br>—Richard FEYNMAN
