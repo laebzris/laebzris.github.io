@@ -13,8 +13,7 @@ Rommel Martinez is a researcher with three decades of experience in software eng
 administration; and programming language theory.
 
 His interests lie with synthetic consciousness, artificial intelligence, reasoning, knowledge,
-information, minds, and computationalism. He is the Chief Executive Officer of VEDA Technologies,
-Inc.
+information, minds, and computationalism. He is the Chief Executive Officer of [VEDA Technologies, Inc.](https://veda-tech.com/en/)
 
 He lives with his wife and son in the Philippines.
 

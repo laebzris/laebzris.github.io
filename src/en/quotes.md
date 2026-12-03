@@ -1353,3 +1353,6 @@ the years.
 
 
 - What the ancients called a clever fighter is one who not only wins, but excels in winning with ease.<br>—Sun Tzu
+
+
+- I would rather have questions that can't be answered, than answers that can't be questioned.<br>—Richard Feynman

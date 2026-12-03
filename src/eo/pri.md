@@ -12,7 +12,7 @@ Rommel Martinez estas esploristo kun tri jardekoj da sperto en programado; siste
 programlingva teorio kaj desegnado.
 
 Interesas al li la sinteza konscio, la artefarita inteligenteco, la rezonado, la scio, la informo, la mensoj, kaj komputademismo.
-Li estas la ĉefa afergvida oficisto de VEDA Teĥnologioj, Ink.
+Li estas la ĉefa afergvida oficisto de [VEDA Teĥnologioj, Ink](https://veda-tech.com/eo/).
 
 Li loĝas kun sia edzino kaj filo en Filipinoj.
 
