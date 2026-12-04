@@ -1347,3 +1347,6 @@ tra la jaroj.
 
 
 - Mi povus havi demandojn kiuj ne povas esti prirespondita, anstataŭ havi respondojn kiuj ne povas esti demandita.<br>—Richard FEYNMAN
+
+
+- Ĉe la fundo de puto, oni nur povas vidi supren. La estinteco estas kaŝita el tiuj kiuj rigardas antaŭen.<br>—Sinrojo Ĉampinjono, Hollow Knight: Silksong

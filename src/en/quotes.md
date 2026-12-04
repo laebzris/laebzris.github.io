@@ -1356,3 +1356,6 @@ the years.
 
 
 - I would rather have questions that can't be answered, than answers that can't be questioned.<br>—Richard Feynman
+
+
+- At the bottom of a well, you can only look up. The past is hidden from those who look forward.<br>—Mister Mushroom, Hollow Knight: Silksong 
